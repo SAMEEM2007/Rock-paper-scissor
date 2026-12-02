@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rock Paper Scissors - Pro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="game-container">
+
+<header>
+    <h1>Rock Paper Scissors</h1>
+    <p>Challenge the computer and win the match!</p>
+</header>
+
+<!-- SETTINGS -->
+<div class="settings">
+    <div>
+        <label for="game-mode">GAME MODE</label>
+        <select id="game-mode">
+            <option value="5">Best of 5</option>
+            <option value="10">Best of 10</option>
+            <option value="unlimited">Unlimited</option>
+        </select>
+    </div>
+
+    <button class="sound-btn" id="sound-btn">Sound: ON</button>
+</div>
+
+<!-- SCOREBOARD -->
+<section class="scoreboard">
+    <div class="score-box">
+        <span>You</span>
+        <strong class="player-score" id="player-score">0</strong>
+    </div>
+
+    <div class="score-box">
+        <span>Draws</span>
+        <strong class="draw-score" id="draw-score">0</strong>
+    </div>
+
+    <div class="score-box">
+        <span>Computer</span>
+        <strong class="computer-score" id="computer-score">0</strong>
+    </div>
+</section>
+
+<!-- PROGRESS -->
+<div class="progress-section">
+    <div class="progress-info">
+        <span>Match Progress</span>
+        <span id="progress-text">0 / 5</span>
+    </div>
+
+    <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+    </div>
+</div>
+
+<!-- ARENA -->
+<section class="arena">
+    <div class="combatant">
+        <p>YOUR CHOICE</p>
+        <div class="choice-display" id="player-display">❔</div>
+    </div>
+
+    <div class="vs">VS</div>
+
+    <div class="combatant">
+        <p>COMPUTER</p>
+        <div class="choice-display" id="computer-display">❔</div>
+    </div>
+</section>
+
+<!-- RESULT -->
+<section class="result-banner" id="result-banner">
+    <h3 id="result-title">Ready to Play!</h3>
+    <p id="result-detail">Choose your move below.</p>
+</section>
+
+<!-- CONTROLS -->
+<p class="controls-label">MAKE YOUR MOVE</p>
+
+<div class="choices-grid">
+    <button class="choice-btn" data-choice="rock">
+        <span class="emoji">🪨</span>
+        <span>Rock (R)</span>
+    </button>
+
+    <button class="choice-btn" data-choice="paper">
+        <span class="emoji">📄</span>
+        <span>Paper (P)</span>
+    </button>
+
+    <button class="choice-btn" data-choice="scissors">
+        <span class="emoji">✂️</span>
+        <span>Scissors (S)</span>
+    </button>
+</div>
+
+<!-- STATISTICS -->
+<section class="stats">
+    <div class="stat-box">
+        <p>Win Percentage</p>
+        <strong id="win-rate">0%</strong>
+    </div>
+
+    <div class="stat-box">
+        <p>Total Rounds</p>
+        <strong id="total-rounds">0</strong>
+    </div>
+</section>
+
+<!-- HISTORY -->
+<section class="history-section">
+    <div class="history-heading">
+        <h3>Game History</h3>
+        <span id="history-count">0 rounds</span>
+    </div>
+
+    <div class="history-list" id="history-list">
+        <div class="empty-history">No rounds played yet.</div>
+    </div>
+</section>
+
+<!-- ACTIONS -->
+<div class="actions">
+    <button class="action-btn" id="new-match">New Match</button>
+    <button class="action-btn secondary" id="reset-all">Reset All</button>
+</div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
